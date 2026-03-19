@@ -1,0 +1,64 @@
+@import "https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css";
+
+/* Cor principal do app */
+:root {
+    --primary-color: #ff4d4d;
+    --secondary-color: #ff7a00;
+    --background-color: #f5f5f5;
+}
+
+/* Layout geral */
+body {
+    background-color: var(--background-color);
+    font-family: "Segoe UI", Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--primary-color);
+}
+
+.navbar-item,
+.navbar-item strong {
+    color: white;
+}
+
+.navbar-item:hover {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+/* Conteúdo principal */
+main {
+    flex: 1;
+}
+
+/* Footer */
+.footer {
+    background-color: #222;
+    color: white;
+}
+
+/* Cards de comida (para usar depois) */
+.card {
+    border-radius: 12px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* Botões */
+.button.is-primary {
+    background-color: var(--primary-color);
+    border: none;
+}
+
+.button.is-primary:hover {
+    background-color: var(--secondary-color);
+}
+

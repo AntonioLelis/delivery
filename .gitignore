@@ -1,0 +1,24 @@
+# Python (Arquivos compilados)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambiente Virtual (O MAIS IMPORTANTE)
+venv/
+ENV/
+env/
+.env
+.venv
+
+# Banco de Dados (Caso use SQLite no futuro)
+*.db
+*.sqlite3
+
+# IDEs (VS Code, PyCharm, etc.)
+.vscode/
+.idea/
+.DS_Store
+
+# Flask
+instance/
+.webassets-cache
